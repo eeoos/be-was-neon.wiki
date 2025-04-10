@@ -20,7 +20,7 @@ public static byte[] readFileBytes(String path) throws IOException{
     } 
 }
 ``` 
-<br>
+
 이 방식은 IDE와 JAR 환경에서 모두 동작한다. `src/main/resources` 내의 파일은 빌드 시 자동으로 `classpath`에 포함되는데 리소스를 `InputStream`으로 읽기 때문에 파일 시스템에 직접 접근하지 않는다.
 
 ---
